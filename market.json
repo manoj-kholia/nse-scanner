@@ -3,29 +3,21 @@
  "verdict": "CONFIRMED UPTREND",
  "buy_breakouts": true,
  "advice": "Breakouts are worth taking at full position size.",
- "last": 25884.5,
- "day_change_pct": 0.25,
+ "last": 26150.55,
+ "day_change_pct": 2.12,
  "above_50dma": true,
  "above_200dma": true,
  "rising_50dma": true,
- "sma50": 23615.99,
- "sma200": 24003.92,
- "distribution_days": 3,
+ "sma50": 23720.81,
+ "sma200": 24005.19,
+ "distribution_days": 1,
  "distribution_window": 25,
  "distribution_detail": [
-  {
-   "date": "2026-10-21",
-   "pct": -0.34
-  },
-  {
-   "date": "2026-10-22",
-   "pct": -0.54
-  },
   {
    "date": "2026-11-23",
    "pct": -1.75
   }
  ],
- "pct_off_52w_high": -1.85,
- "checked": "28 Nov 2026, 03:20 IST"
+ "pct_off_52w_high": -0.84,
+ "checked": "01 Dec 2026, 09:01 IST"
 }

@@ -103,6 +103,7 @@ AKASH,,,2026-09-24
 AKCAPIT,,,2026-09-24
 AKG,,,2026-09-24
 AKSHAR,,,2026-09-24
+AKSHARCHEM,Specialty Chemicals,Basic Materials,2026-12-01
 AKUMS,,,2026-09-24
 ALANKIT,,,2026-09-24
 ALBERTDAVD,,,2026-09-24
@@ -515,6 +516,7 @@ CRYSTALCP,,,2026-11-25
 CSBBANK,Banks - Regional,Financial Services,2026-09-24
 CSLFINANCE,Credit Services,Financial Services,2026-09-24
 CSM,Information Technology Services,Technology,2026-09-24
+CTE,Information Technology Services,Technology,2026-12-01
 CUB,Banks - Regional,Financial Services,2026-09-24
 CUBEXTUB,Copper,Basic Materials,2026-09-24
 CUMMINSIND,Specialty Industrial Machinery,Industrials,2026-09-24
@@ -1028,6 +1030,7 @@ INDTERRAIN,,,2026-09-28
 INDTONER,,,2026-10-29
 INDUSINDBK,,,2026-09-28
 INDUSTOWER,,,2026-09-28
+INFINIUM,,,2026-12-01
 INFOBEAN,,,2026-09-28
 INFOMEDIA,,,2026-09-28
 INFY,,,2026-09-28
@@ -1213,6 +1216,7 @@ KOKUYOCMLN,Business Equipment & Supplies,Industrials,2026-09-28
 KOLTEPATIL,Real Estate - Development,Real Estate,2026-09-28
 KOPRAN,Drug Manufacturers - General,Healthcare,2026-09-28
 KOTAKBANK,Banks - Regional,Financial Services,2026-09-28
+KOTARISUG,Confectioners,Consumer Defensive,2026-12-01
 KOTHARIPET,Specialty Chemicals,Basic Materials,2026-09-28
 KOTHARIPRO,Conglomerates,Industrials,2026-09-28
 KOTIC,Agricultural Inputs,Basic Materials,2026-09-28
@@ -1234,6 +1238,7 @@ KRITI,Building Products & Equipment,Industrials,2026-09-28
 KRITIKA,Steel,Basic Materials,2026-09-28
 KRITINUT,Packaged Foods,Consumer Defensive,2026-09-28
 KRN,Electronic Components,Technology,2026-09-28
+KRONOX,Specialty Chemicals,Basic Materials,2026-12-01
 KROSS,Auto Parts,Consumer Cyclical,2026-09-28
 KRSNAA,Diagnostics & Research,Healthcare,2026-09-28
 KRYSTAL,Specialty Business Services,Industrials,2026-09-28
@@ -1410,6 +1415,7 @@ MIDHANI,Steel,Basic Materials,2026-09-29
 MIDWESTLTD,Building Materials,Basic Materials,2026-09-29
 MIIL,Real Estate - Development,Real Estate,2026-09-29
 MILKYMIST,Packaged Foods,Consumer Defensive,2026-11-24
+MINALIND,Luxury Goods,Consumer Cyclical,2026-12-01
 MINDACORP,Auto Parts,Consumer Cyclical,2026-09-29
 MINDTECK,Information Technology Services,Technology,2026-09-29
 MIRZAINT,Footwear & Accessories,Consumer Cyclical,2026-09-29
@@ -1448,6 +1454,7 @@ MOTHERSON,Auto Parts,Consumer Cyclical,2026-09-29
 MOTILALOFS,Capital Markets,Financial Services,2026-09-29
 MOTISONS,Luxury Goods,Consumer Cyclical,2026-09-29
 MOTOGENFIN,Real Estate Services,Real Estate,2026-09-29
+MPDL,Real Estate - Development,Real Estate,2026-12-01
 MPHASIS,Information Technology Services,Technology,2026-09-29
 MPIMANIPAL,Software - Infrastructure,Technology,2026-09-29
 MPSLTD,Publishing,Communication Services,2026-09-29
@@ -1474,6 +1481,7 @@ MUTHOOTMF,Credit Services,Financial Services,2026-09-29
 MVELECTRO,Electrical Equipment & Parts,Industrials,2026-09-29
 MVGJL,Luxury Goods,Consumer Cyclical,2026-09-29
 MWL,Steel,Basic Materials,2026-09-29
+MYSORPETRO,Chemicals,Basic Materials,2026-12-01
 NACLIND,Agricultural Inputs,Basic Materials,2026-09-29
 NAGREEKCAP,Asset Management,Financial Services,2026-09-29
 NAGREEKEXP,Textile Manufacturing,Consumer Cyclical,2026-09-29
@@ -2021,7 +2029,9 @@ SICALLOG,Integrated Freight & Logistics,Industrials,2026-11-02
 SIEL,Packaging & Containers,Consumer Cyclical,2026-09-30
 SIEMENS,Specialty Industrial Machinery,Industrials,2026-09-30
 SIGACHI,Drug Manufacturers - Specialty & Generic,Healthcare,2026-09-30
+SIGIND,Conglomerates,Industrials,2026-12-01
 SIGMA,Information Technology Services,Technology,2026-09-30
+SIGMAADV,Aerospace & Defense,Industrials,2026-12-01
 SIGNATURE,Real Estate - Development,Real Estate,2026-09-30
 SIGNPOST,Advertising Agencies,Communication Services,2026-09-30
 SIKA,Aerospace & Defense,Industrials,2026-09-30
@@ -2077,6 +2087,7 @@ SPARC,Drug Manufacturers - Specialty & Generic,Healthcare,2026-09-30
 SPCENET,Capital Markets,Financial Services,2026-09-30
 SPECIALITY,Restaurants,Consumer Cyclical,2026-11-16
 SPECTRUM,Electrical Equipment & Parts,Industrials,2026-11-02
+SPECTSTM,,,2026-12-01
 SPELS,Semiconductors,Technology,2026-11-11
 SPENCERS,Department Stores,Consumer Cyclical,2026-09-30
 SPIC,Agricultural Inputs,Basic Materials,2026-09-30
@@ -2150,6 +2161,7 @@ SUPREME,,,2026-10-01
 SUPREMEIND,,,2026-10-01
 SUPREMEINF,,,2026-10-01
 SUPRIYA,,,2026-10-01
+SUPTANERY,Footwear & Accessories,Consumer Cyclical,2026-12-01
 SURAJEST,,,2026-10-01
 SURAJLTD,,,2026-10-01
 SURAKSHA,,,2026-10-01
@@ -2168,6 +2180,7 @@ SVGLOBAL,,,2026-10-01
 SVLL,,,2026-10-01
 SVPGLOB,,,2026-10-01
 SWANCORP,,,2026-10-01
+SWARAJ,Textile Manufacturing,Consumer Cyclical,2026-12-01
 SWARAJENG,,,2026-10-01
 SWARNSAR,,,2026-10-01
 SWASTIKAIN,,,2026-10-15
@@ -2372,6 +2385,7 @@ VEDPOWER,,,2026-10-01
 VEEDOL,,,2026-10-01
 VEEFIN,,,2026-11-09
 VEEGALAND,Real Estate - Diversified,Real Estate,2026-10-05
+VELJAN,Specialty Industrial Machinery,Industrials,2026-12-01
 VENKEYS,,,2026-10-01
 VENTIVE,,,2026-10-01
 VENUSPIPES,,,2026-10-01
