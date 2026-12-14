@@ -1,12 +1,12 @@
 {
  "ok": true,
- "headline": "19 in play",
+ "headline": "20 in play",
  "detail": "199 of 200 symbols had usable opening data.",
  "scanned": 200,
  "usable": 199,
- "kept": 19,
+ "kept": 20,
  "reasons": {
   "no data returned": 1
  },
- "checked": "11 Dec 2026, 20:28"
+ "checked": "14 Dec 2026, 20:25"
 }
