@@ -46,6 +46,7 @@ ACGL,,,2026-09-24
 ACI,,,2026-09-24
 ACL,,,2026-09-24
 ACMESOLAR,,,2026-09-24
+ACSTECH,Information Technology Services,Technology,2026-12-15
 ACUTAAS,,,2026-09-24
 ADANIENSOL,,,2026-09-24
 ADANIENT,,,2026-09-24
@@ -102,6 +103,7 @@ AJOONI,,,2026-09-24
 AKASH,,,2026-09-24
 AKCAPIT,,,2026-09-24
 AKG,,,2026-09-24
+AKI,Footwear & Accessories,Consumer Cyclical,2026-12-15
 AKSHAR,,,2026-09-24
 AKSHARCHEM,Specialty Chemicals,Basic Materials,2026-12-01
 AKUMS,,,2026-09-24
@@ -177,6 +179,7 @@ ARE&M,,,2026-09-24
 ARENTERP,,,2026-09-24
 ARFIN,,,2026-09-24
 ARHAM,,,2026-10-29
+ARIES,Agricultural Inputs,Basic Materials,2026-12-15
 ARIHANT,,,2026-09-24
 ARIHANTCAP,,,2026-09-24
 ARIHANTSUP,,,2026-09-24
@@ -353,6 +356,7 @@ BIRLACABLE,Communication Equipment,Technology,2026-09-24
 BIRLACORPN,Building Materials,Basic Materials,2026-09-24
 BIRLAMONEY,Capital Markets,Financial Services,2026-09-24
 BIRLANU,Building Products & Equipment,Industrials,2026-09-24
+BIRLAPREC,Tools & Accessories,Industrials,2026-12-15
 BLACKBUCK,Software - Application,Technology,2026-09-24
 BLACKROSE,,,2026-09-28
 BLAL,Shell Companies,Financial Services,2026-09-24
@@ -404,6 +408,7 @@ BSOFT,Information Technology Services,Technology,2026-09-24
 BTML,Entertainment,Communication Services,2026-09-24
 BTTL,,,2026-10-12
 BUILDPRO,Home Improvement Retail,Consumer Cyclical,2026-09-24
+BURNPUR,Building Materials,Basic Materials,2026-12-15
 BUTTERFLY,"Furnishings, Fixtures & Appliances",Consumer Cyclical,2026-09-24
 BVCL,Building Materials,Basic Materials,2026-09-24
 BYKE,Lodging,Consumer Cyclical,2026-09-24
@@ -524,6 +529,7 @@ CUBEXTUB,Copper,Basic Materials,2026-09-24
 CUMMINSIND,Specialty Industrial Machinery,Industrials,2026-09-24
 CUPID,Household & Personal Products,Consumer Defensive,2026-09-24
 CURAA,Software - Application,Technology,2026-11-02
+CYBERMEDIA,Publishing,Communication Services,2026-12-15
 CYBERTECH,Information Technology Services,Technology,2026-10-05
 CYIENT,Conglomerates,Industrials,2026-09-24
 CYIENTDLM,Aerospace & Defense,Industrials,2026-09-24
@@ -787,6 +793,7 @@ GFLLIMITED,Asset Management,Financial Services,2026-09-25
 GHCL,Chemicals,Basic Materials,2026-09-25
 GHCLTEXTIL,Textile Manufacturing,Consumer Cyclical,2026-09-25
 GICHSGFIN,Mortgage Finance,Financial Services,2026-09-25
+GICL,Integrated Freight & Logistics,Industrials,2026-12-15
 GICRE,Insurance - Reinsurance,Financial Services,2026-09-25
 GILLANDERS,Farm Products,Consumer Defensive,2026-09-25
 GILLETTE,Household & Personal Products,Consumer Defensive,2026-09-25
@@ -874,6 +881,7 @@ GUJAPOLLO,,,2026-09-28
 GUJENERGY,,,2026-09-28
 GUJRAFFIA,,,2026-09-28
 GUJTHEM,,,2026-09-28
+GUJVICTORY,Copper,Basic Materials,2026-12-15
 GULFOILLUB,,,2026-09-28
 GULFPETRO,Oil & Gas Refining & Marketing,Energy,2026-12-08
 GULPOLY,,,2026-09-28
@@ -971,6 +979,7 @@ HUHTAMAKI,,,2026-09-28
 HYBRIDFIN,,,2026-09-28
 HYUNDAI,,,2026-09-28
 IBULLSLTD,,,2026-09-28
+ICDSLTD,Real Estate Services,Real Estate,2026-12-15
 ICEMAKE,,,2026-09-28
 ICICIAMC,,,2026-09-28
 ICICIBANK,,,2026-09-28
@@ -1172,6 +1181,7 @@ KANANIIND,Luxury Goods,Consumer Cyclical,2026-09-28
 KANCHI,Specialty Chemicals,Basic Materials,2026-09-28
 KANCOTEA,Farm Products,Consumer Defensive,2026-09-28
 KANOHAR,Electrical Equipment & Parts,Industrials,2026-09-28
+KANORICHEM,Chemicals,Basic Materials,2026-12-15
 KANPRPLA,Packaging & Containers,Consumer Cyclical,2026-09-28
 KANSAINER,Specialty Chemicals,Basic Materials,2026-09-28
 KAPSTON,Specialty Business Services,Industrials,2026-09-28
@@ -1272,6 +1282,7 @@ LALITHAA,Luxury Goods,Consumer Cyclical,2026-09-28
 LALPATHLAB,Diagnostics & Research,Healthcare,2026-09-28
 LAMBODHARA,Textile Manufacturing,Consumer Cyclical,2026-09-28
 LANCER,Integrated Freight & Logistics,Industrials,2026-09-28
+LANCORHOL,Real Estate - Development,Real Estate,2026-12-15
 LANDMARK,Auto & Truck Dealerships,Consumer Cyclical,2026-09-28
 LANDSMILL,Conglomerates,Industrials,2026-09-28
 LAOPALA,"Furnishings, Fixtures & Appliances",Consumer Cyclical,2026-09-28
@@ -1358,6 +1369,7 @@ MAMATA,Specialty Industrial Machinery,Industrials,2026-09-28
 MANAKALUCO,Aluminum,Basic Materials,2026-09-28
 MANAKCOAT,Metal Fabrication,Industrials,2026-09-28
 MANAKSIA,Metal Fabrication,Industrials,2026-09-29
+MANAKSTEEL,Steel,Basic Materials,2026-12-15
 MANALIPETC,Specialty Chemicals,Basic Materials,2026-09-29
 MANAPPURAM,Credit Services,Financial Services,2026-09-29
 MANBA,Credit Services,Financial Services,2026-09-29
@@ -1410,6 +1422,7 @@ MEDPLUS,Pharmaceutical Retailers,Healthcare,2026-09-29
 MEESHO,Internet Retail,Consumer Cyclical,2026-09-29
 MEGASTAR,Packaged Foods,Consumer Defensive,2026-09-29
 MEIL,Electrical Equipment & Parts,Industrials,2026-09-29
+MENNPIS,Auto Parts,Consumer Cyclical,2026-12-15
 MENONBE,Auto Parts,Consumer Cyclical,2026-09-29
 MERCANTILE,Real Estate Services,Real Estate,2026-09-29
 MERCURYEV,Auto Manufacturers,Consumer Cyclical,2026-09-29
@@ -1426,6 +1439,7 @@ MICEL,Electronic Components,Technology,2026-10-26
 MIDHANI,Steel,Basic Materials,2026-09-29
 MIDWESTLTD,Building Materials,Basic Materials,2026-09-29
 MIIL,Real Estate - Development,Real Estate,2026-09-29
+MILEGEARS,Auto Parts,Consumer Cyclical,2026-12-15
 MILKYMIST,Packaged Foods,Consumer Defensive,2026-11-24
 MINALIND,Luxury Goods,Consumer Cyclical,2026-12-01
 MINDACORP,Auto Parts,Consumer Cyclical,2026-09-29
@@ -1446,6 +1460,7 @@ MOBIKWIK,Software - Infrastructure,Technology,2026-09-29
 MODINATUR,Packaged Foods,Consumer Defensive,2026-09-29
 MODIRUBBER,Real Estate Services,Real Estate,2026-09-29
 MODIS,Real Estate - Development,Real Estate,2026-09-29
+MODISONLTD,Electrical Equipment & Parts,Industrials,2026-12-15
 MODTHREAD,Textile Manufacturing,Consumer Cyclical,2026-09-29
 MOHITE,Textile Manufacturing,Consumer Cyclical,2026-09-29
 MOHITIND,Textile Manufacturing,Consumer Cyclical,2026-09-29
@@ -1819,6 +1834,7 @@ RAYMONDLSL,Apparel Manufacturing,Consumer Cyclical,2026-09-30
 RAYMONDREL,Real Estate - Development,Real Estate,2026-09-30
 RBA,Restaurants,Consumer Cyclical,2026-09-30
 RBLBANK,Banks - Regional,Financial Services,2026-09-30
+RBZJEWEL,Luxury Goods,Consumer Cyclical,2026-12-15
 RCF,Agricultural Inputs,Basic Materials,2026-09-30
 RECLTD,Credit Services,Financial Services,2026-09-30
 REDINGTON,Information Technology Services,Technology,2026-09-30
@@ -2115,9 +2131,11 @@ SPLPETRO,Specialty Chemicals,Basic Materials,2026-09-30
 SPMLINFRA,Engineering & Construction,Industrials,2026-09-30
 SPORTKING,Textile Manufacturing,Consumer Cyclical,2026-09-30
 SRD,Specialty Chemicals,Basic Materials,2026-09-30
+SREEL,Footwear & Accessories,Consumer Cyclical,2026-12-15
 SRF,Conglomerates,Industrials,2026-09-30
 SRGHFL,Mortgage Finance,Financial Services,2026-09-30
 SRHHYPOLTD,Chemicals,Basic Materials,2026-09-30
+SRIKPRIND,Building Products & Equipment,Industrials,2026-12-15
 SRIT,Information Technology Services,Technology,2026-10-21
 SRM,Engineering & Construction,Industrials,2026-09-30
 SRTL,Textile Manufacturing,Consumer Cyclical,2026-09-30
@@ -2221,6 +2239,7 @@ TAKE,,,2026-10-01
 TALBROAUTO,,,2026-10-01
 TAMBOLIIN,,,2026-10-12
 TANAA,,,2026-10-01
+TANFACIND,,,2026-12-15
 TANLA,,,2026-10-01
 TARACHAND,,,2026-10-01
 TARAPUR,,,2026-10-01
@@ -2307,6 +2326,7 @@ TOLINS,,,2026-10-01
 TONBO,Aerospace & Defense,Industrials,2026-10-23
 TORNTPHARM,,,2026-10-01
 TORNTPOWER,,,2026-10-01
+TOTAL,Integrated Freight & Logistics,Industrials,2026-12-15
 TOUCHWOOD,,,2026-10-01
 TOYAMSL,,,2026-10-01
 TPHQ,Engineering & Construction,Industrials,2026-11-24
@@ -2391,6 +2411,7 @@ VADILENT,,,2026-10-01
 VAIBHAVGBL,,,2026-10-01
 VAISHALI,,,2026-10-01
 VAKRANGEE,,,2026-10-01
+VALIANTLAB,Drug Manufacturers - Specialty & Generic,Healthcare,2026-12-15
 VALIANTORG,,,2026-10-01
 VAML,,,2026-10-01
 VARDHACRLC,Textile Manufacturing,Consumer Cyclical,2026-10-05
