@@ -49,7 +49,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
 
           # Everything this run generates. Nothing else belongs here.
-                    OUTPUTS="docs/data.json EQUITY_L.csv EQUITY_L_live.csv cup_handle_signals.csv market.json sector_map.csv update_log.txt"
+          # docs/prices.json is the last price for the whole universe, which
+          # the trade journal reads for the stocks that did not pass the screen.
+          OUTPUTS="docs/data.json docs/prices.json EQUITY_L.csv EQUITY_L_live.csv cup_handle_signals.csv market.json sector_map.csv update_log.txt"
 
           stage() {
             for p in $OUTPUTS; do
