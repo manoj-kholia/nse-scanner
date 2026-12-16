@@ -1,0 +1,83 @@
+name: Live prices
+
+# Intraday prices for the symbols the trade journal holds, roughly every five
+# minutes while the market is open.
+#
+# Two things to know about GitHub's scheduler before trusting the cadence:
+# five minutes is the floor it accepts, and under load it runs late — ten or
+# twenty minutes is ordinary on free runners. Combined with Yahoo's own delay,
+# reckon on prices fifteen to twenty-five minutes behind the tape. The journal
+# shows the timestamp rather than implying it is live.
+#
+# GitHub also disables scheduled workflows in repositories with no activity for
+# 60 days. The daily scan commits on weekdays, so this one stays awake with it.
+
+on:
+  schedule:
+    # 03:45–10:30 UTC is 09:15–16:00 IST: the open through a little after close.
+    - cron: '*/5 4-10 * * 1-5'
+    - cron: '45,50,55 3 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  # A late run must not collide with the next one and fight over the push.
+  group: live-prices
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install yfinance requests
+
+      - name: Fetch prices for the journal's open positions
+        env:
+          WATCHLIST_URL: https://mooltherapy.com/feed/watchlist.json
+        run: python live_prices.py
+
+      - name: Publish
+        run: |
+          if [ ! -f docs/live.json ]; then
+            echo "nothing written this run"
+            exit 0
+          fi
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/live.json
+
+          # Prices that have not moved are not worth a commit. Outside market
+          # hours this means the workflow runs and commits nothing at all.
+          if git diff --cached --quiet; then
+            echo "prices unchanged"
+            exit 0
+          fi
+
+          git commit -m "Live prices $(TZ=Asia/Kolkata date '+%d %b %H:%M IST') [skip ci]"
+
+          # The daily scan pushes to the same branch. If it got there first,
+          # rebase this one small file on top rather than failing the run.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git fetch origin main
+            git rebase origin/main || git rebase --abort
+            sleep 5
+          done
+
+          echo "could not push after three attempts"
+          exit 1
