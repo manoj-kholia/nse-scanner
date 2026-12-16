@@ -17,6 +17,7 @@ LIVE = os.path.join(HERE, "EQUITY_L_live.csv")
 SIGS = os.path.join(HERE, "cup_handle_signals.csv")
 DOCS = os.path.join(HERE, "docs")
 OUT = os.path.join(DOCS, "data.json")
+PRICES = os.path.join(DOCS, "prices.json")
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
