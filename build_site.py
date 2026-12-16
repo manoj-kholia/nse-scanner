@@ -4,6 +4,10 @@ build_site.py
 -------------
 Packs the latest run into docs/data.json, which the dashboard fetches.
 Runs after update_nse_data.py -> screen_stocks.py -> find_patterns.py.
+
+Also writes docs/prices.json: the last price for every symbol in the
+universe, not just the screened shortlist, so a journal holding anything
+else can still mark it to market.
 """
 
 import os
@@ -106,8 +110,29 @@ def main():
     with open(OUT, "w") as fh:
         json.dump(payload, fh, separators=(",", ":"))
 
+    # Last price for the whole universe, not just the screened shortlist, so a
+    # journal holding anything else can still mark it to market. Symbols with
+    # no usable price are left out rather than written as 0 — a zero price
+    # reads as a total loss on the position holding it.
+    px = live[["Symbol", "Last Price"]].copy()
+    px["Symbol"] = px["Symbol"].astype(str).str.strip().str.upper()
+    px["Last Price"] = pd.to_numeric(px["Last Price"], errors="coerce")
+    px = px[(px["Symbol"] != "") & px["Last Price"].notna() & (px["Last Price"] > 0)]
+
+    prices = {s: round(float(p), 2) for s, p in zip(px["Symbol"], px["Last Price"])}
+
+    with open(PRICES, "w") as fh:
+        json.dump({
+            "built": payload["built"],
+            "dataStamp": stamp,
+            "count": len(prices),
+            "prices": prices,
+        }, fh, separators=(",", ":"))
+
     kb = os.path.getsize(OUT) / 1024
+    pkb = os.path.getsize(PRICES) / 1024
     print(f"wrote {OUT}  ({kb:.0f} KB)")
+    print(f"wrote {PRICES}  ({pkb:.0f} KB, {len(prices)} symbols)")
     print(f"  universe {universe} | screened {len(payload['screened'])} | "
           f"signals {len(payload['signals'])} | "
           f"market {market['verdict'] if market else 'unknown'}")
