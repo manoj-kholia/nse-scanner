@@ -1,10 +1,10 @@
 {
  "ok": true,
- "headline": "11 in play",
+ "headline": "10 in play",
  "detail": "All 200 symbols returned data.",
  "scanned": 200,
  "usable": 200,
- "kept": 11,
+ "kept": 10,
  "reasons": {},
- "checked": "16 Dec 2026, 15:04"
+ "checked": "17 Dec 2026, 10:46"
 }
