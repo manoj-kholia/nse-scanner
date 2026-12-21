@@ -33,6 +33,7 @@ ABDL,,,2026-09-24
 ABFRL,,,2026-09-24
 ABINFRA,Engineering & Construction,Industrials,2026-11-24
 ABLBL,,,2026-09-24
+ABMINTLLTD,Specialty Chemicals,Basic Materials,2026-12-21
 ABMKNO,,,2026-09-24
 ABREL,,,2026-09-24
 ABSLAMC,,,2026-09-24
@@ -135,6 +136,7 @@ AMBER,,,2026-09-24
 AMBICAAGAR,,,2026-09-24
 AMBIKCO,,,2026-09-24
 AMBUJACEM,,,2026-09-24
+AMDIND,Packaging & Containers,Consumer Cyclical,2026-12-21
 AMJLAND,,,2026-09-24
 AMNPLST,,,2026-09-24
 AMRUTANJAN,,,2026-09-24
@@ -145,6 +147,7 @@ ANDHRSUGAR,,,2026-09-24
 ANDREWYU,,,2026-09-24
 ANGELONE,,,2026-09-24
 ANIKINDS,,,2026-09-24
+ANMOL,Thermal Coal,Energy,2026-12-21
 ANNAPURNA,,,2026-09-24
 ANNU,,,2026-09-24
 ANSALBU,,,2026-09-24
@@ -451,6 +454,7 @@ CENTURYPLY,Lumber & Wood Production,Basic Materials,2026-09-24
 CERA,Building Products & Equipment,Industrials,2026-09-24
 CESC,Utilities - Regulated Electric,Utilities,2026-09-24
 CEWATER,Utilities - Regulated Water,Utilities,2026-09-24
+CFEL,Utilities - Regulated Gas,Utilities,2026-12-21
 CGCL,Credit Services,Financial Services,2026-09-24
 CGPOWER,Electrical Equipment & Parts,Industrials,2026-09-24
 CGVAK,Software - Application,Technology,2026-09-24
@@ -565,6 +569,7 @@ DDEVPLSTIK,,,2026-09-25
 DECCANCE,,,2026-09-25
 DECNGOLD,,,2026-09-25
 DEEDEV,,,2026-09-25
+DEEP,Specialty Chemicals,Basic Materials,2026-12-21
 DEEPA,,,2026-09-25
 DEEPAKFERT,,,2026-09-25
 DEEPAKNTR,,,2026-09-25
@@ -849,11 +854,13 @@ GPIL,,,2026-09-28
 GPPL,,,2026-09-28
 GPTHEALTH,,,2026-09-28
 GPTINFRA,,,2026-09-28
+GRADIENTE,Entertainment,Communication Services,2026-12-21
 GRANDOAK,,,2026-09-28
 GRANULES,,,2026-09-28
 GRAPHITE,,,2026-09-28
 GRASIM,,,2026-09-28
 GRAUWEIL,,,2026-09-28
+GRAVISSHO,Lodging,Consumer Cyclical,2026-12-21
 GRAVITA,,,2026-09-28
 GREAVESCOT,,,2026-09-28
 GREENLAM,,,2026-09-28
@@ -1274,10 +1281,12 @@ KSHINTL,Electrical Equipment & Parts,Industrials,2026-09-28
 KSHITIJPOL,Business Equipment & Supplies,Industrials,2026-09-28
 KSL,Steel,Basic Materials,2026-09-28
 KSOLVES,Software - Application,Technology,2026-09-28
+KSR,Footwear & Accessories,Consumer Cyclical,2026-12-21
 KTKBANK,Banks - Regional,Financial Services,2026-09-28
 KUANTUM,Paper & Paper Products,Basic Materials,2026-09-28
 KUSUMGAR,Textile Manufacturing,Consumer Cyclical,2026-09-28
 KWIL,Packaged Foods,Consumer Defensive,2026-09-28
+LADDERUP,Capital Markets,Financial Services,2026-12-21
 LAGNAM,Textile Manufacturing,Consumer Cyclical,2026-09-28
 LAHOTIOV,Textile Manufacturing,Consumer Cyclical,2026-09-28
 LAKSHMIMIL,Textile Manufacturing,Consumer Cyclical,2026-09-28
@@ -1421,6 +1430,7 @@ MCLOUD,Information Technology Services,Technology,2026-09-29
 MCX,Financial Data & Stock Exchanges,Financial Services,2026-09-29
 MEDANTA,Medical Care Facilities,Healthcare,2026-09-29
 MEDIASSIST,Healthcare Plans,Healthcare,2026-09-29
+MEDICAMEQ,Drug Manufacturers - Specialty & Generic,Healthcare,2026-12-21
 MEDICAPQ,Real Estate - Diversified,Real Estate,2026-11-02
 MEDICO,Drug Manufacturers - Specialty & Generic,Healthcare,2026-09-29
 MEDPLUS,Pharmaceutical Retailers,Healthcare,2026-09-29
@@ -1503,6 +1513,7 @@ MUFIN,Credit Services,Financial Services,2026-09-29
 MUFTI,Apparel Retail,Consumer Cyclical,2026-09-29
 MUKANDLTD,Steel,Basic Materials,2026-09-29
 MUKESHB,Capital Markets,Financial Services,2026-09-29
+MUKKA,Packaged Foods,Consumer Defensive,2026-12-21
 MUKTAARTS,Entertainment,Communication Services,2026-09-29
 MUNJALAU,Auto Parts,Consumer Cyclical,2026-09-29
 MUNJALSHOW,Auto Parts,Consumer Cyclical,2026-09-29
@@ -1807,6 +1818,7 @@ QUINTEGRA,Information Technology Services,Technology,2026-09-30
 RACE,Waste Management,Industrials,2026-09-30
 RACLGEAR,Auto Parts,Consumer Cyclical,2026-09-30
 RADAAN,Entertainment,Communication Services,2026-09-30
+RADHIKAJWE,Luxury Goods,Consumer Cyclical,2026-12-21
 RADIANTCMS,Specialty Business Services,Industrials,2026-09-30
 RADICO,Beverages - Wineries & Distilleries,Consumer Defensive,2026-09-30
 RADIOCITY,Broadcasting,Communication Services,2026-09-30
@@ -2029,6 +2041,7 @@ SHARDAMOTR,Auto Parts,Consumer Cyclical,2026-09-30
 SHARDUL,Capital Markets,Financial Services,2026-11-24
 SHAREINDIA,Capital Markets,Financial Services,2026-09-30
 SHBAJRG,Steel,Basic Materials,2026-09-30
+SHEKHAWATI,Textile Manufacturing,Consumer Cyclical,2026-12-21
 SHEMAROO,Entertainment,Communication Services,2026-09-30
 SHERVANI,Real Estate - Development,Real Estate,2026-09-30
 SHILCTECH,Electrical Equipment & Parts,Industrials,2026-09-30
@@ -2075,6 +2088,7 @@ SIGMAADV,Aerospace & Defense,Industrials,2026-12-01
 SIGNATURE,Real Estate - Development,Real Estate,2026-09-30
 SIGNPOST,Advertising Agencies,Communication Services,2026-09-30
 SIKA,Aerospace & Defense,Industrials,2026-09-30
+SIKKO,Agricultural Inputs,Basic Materials,2026-12-21
 SIL,Textile Manufacturing,Consumer Cyclical,2026-09-30
 SILGO,Luxury Goods,Consumer Cyclical,2026-09-30
 SILINV,Asset Management,Financial Services,2026-09-30
