@@ -1445,6 +1445,7 @@ MEDICO,Drug Manufacturers - Specialty & Generic,Healthcare,2026-09-29
 MEDPLUS,Pharmaceutical Retailers,Healthcare,2026-09-29
 MEESHO,Internet Retail,Consumer Cyclical,2026-09-29
 MEGASTAR,Packaged Foods,Consumer Defensive,2026-09-29
+MEHTAHITEC,Specialty Industrial Machinery,Industrials,2026-12-30
 MEIL,Electrical Equipment & Parts,Industrials,2026-09-29
 MENNPIS,Auto Parts,Consumer Cyclical,2026-12-15
 MENONBE,Auto Parts,Consumer Cyclical,2026-09-29
@@ -2010,6 +2011,7 @@ SCILAL,Real Estate Services,Real Estate,2026-09-30
 SCODATUBES,Steel,Basic Materials,2026-09-30
 SCPL,Packaged Foods,Consumer Defensive,2026-11-24
 SDBL,Beverages - Brewers,Consumer Defensive,2026-09-30
+SDE,Aerospace & Defense,Industrials,2026-12-30
 SEAMECLTD,Marine Shipping,Industrials,2026-09-30
 SECMARK,Consulting Services,Industrials,2026-09-30
 SECURKLOUD,Software - Application,Technology,2026-09-30
@@ -2225,6 +2227,7 @@ SUNTV,Broadcasting,Communication Services,2026-09-30
 SUPERHOUSE,,,2026-10-01
 SUPERSPIN,Textile Manufacturing,Consumer Cyclical,2026-11-02
 SUPRAJIT,,,2026-10-01
+SUPREET,Specialty Chemicals,Basic Materials,2026-12-30
 SUPREME,,,2026-10-01
 SUPREMEIND,,,2026-10-01
 SUPREMEINF,,,2026-10-01
@@ -2293,6 +2296,7 @@ TATVA,,,2026-10-01
 TBOTEK,,,2026-10-01
 TCC,,,2026-10-01
 TCI,,,2026-10-01
+TCIEXG,,,2026-12-30
 TCIEXP,,,2026-10-01
 TCIFINANCE,,,2026-10-01
 TCPLPACK,,,2026-10-01
